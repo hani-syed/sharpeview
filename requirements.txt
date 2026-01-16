@@ -1,0 +1,18 @@
+# Portfolio Analytics Dashboard
+# Python 3.10+ required
+
+# Core data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Financial data (v1.0 has better rate limit handling)
+yfinance>=1.0.0
+
+# Scientific computing and statistics
+scipy>=1.11.0
+
+# Visualization
+plotly>=5.18.0
+
+# Web framework
+streamlit>=1.29.0
